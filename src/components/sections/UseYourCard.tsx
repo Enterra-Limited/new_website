@@ -1,4 +1,5 @@
 import PhotoGallery from "../PhoneGallery";
+import Container from "../ui/Container";
 
 export function PlayStoreIcon() {
   return (
@@ -41,35 +42,37 @@ export function AppleIcon() {
 export default function UseYourCardSection() {
   return (
     <section className="bg-[#f2f1ee] px-6 py-24 sm:px-8">
-      <div className="mx-auto max-w-190 text-center">
-        <p className="flex items-center justify-center gap-2 text-xs font-medium tracking-[0.15em] text-[#8a8780]">
-          <span
-            aria-hidden
-            className="inline-block h-1.5 w-1.5 bg-[#8a8780]"
-          />
-          USE YOUR CARD
-        </p>
-        <h2 className="mt-4 text-[40px] font-semibold leading-tight text-[#1c1c1a] sm:text-[48px]">
-          Spend naira everywhere in Nigeria
-        </h2>
-        <p className="mx-auto mt-4 max-w-110 text-[15px] leading-6 text-[#6b6863]">
-          From local markets to five-star hotels, your Enterra card works wherever you go.
-        </p>
+      <Container>
+        <div className="mx-auto text-center">
+          <p className="flex items-center justify-center gap-2 text-xs font-medium tracking-[0.15em] text-[#8a8780]">
+            <span
+              aria-hidden
+              className="inline-block h-1.5 w-1.5 bg-[#8a8780]"
+            />
+            USE YOUR CARD
+          </p>
+          <h2 className="mt-4 text-[40px] font-semibold leading-tight text-[#1c1c1a] sm:text-[48px]">
+            Spend naira everywhere in Nigeria
+          </h2>
+          <p className="mx-auto mt-4 max-w-110 text-[15px] leading-6 text-[#6b6863]">
+            From local markets to five-star hotels, your Enterra card works wherever you go.
+          </p>
 
-        <a
-          href="#get-app"
-          className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0f3a33] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c2b26]">
-          Get Enterra App
-          <span className="flex items-center gap-1.5 pl-1">
-            <PlayStoreIcon />
-            <AppleIcon />
-          </span>
-        </a>
-      </div>
+          <a
+            href="#get-app"
+            className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0f3a33] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c2b26]">
+            Get Enterra App
+            <span className="flex items-center gap-1.5 pl-1">
+              <PlayStoreIcon />
+              <AppleIcon />
+            </span>
+          </a>
+        </div>
 
-      <div className="mx-auto mt-16 max-w-330">
-        <PhotoGallery />
-      </div>
+        <div className="mx-auto mt-16">
+          <PhotoGallery />
+        </div>
+      </Container>
     </section>
   );
 }

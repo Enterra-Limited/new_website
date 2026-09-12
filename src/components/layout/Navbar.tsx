@@ -23,17 +23,14 @@ export default function Navbar() {
   // The privacy policy page has a light background at the top (no dark
   // hero behind the nav), so the logo starts black there and switches to
   // white once the header gets its solid dark background.
-  const isLightAtTop = pathname === "/privacy-policy";
+  const isLightAtTop = ["/privacy-policy", "/blog"].includes(pathname);
   const logoVariant = isLightAtTop && !solid ? "black" : "white";
 
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        solid
-          ? "bg-brand-950/95 shadow-lg shadow-black/10 backdrop-blur"
-          : "bg-transparent"
-      }`}
-    >
+        solid ? "bg-brand-950/95 shadow-lg shadow-black/10 backdrop-blur" : "bg-transparent"
+      }`}>
       <Container>
         {/* Nav */}
         <div className="flex items-center justify-between py-6">
@@ -44,8 +41,7 @@ export default function Navbar() {
               <a
                 key={link.label}
                 href={link.href}
-                className="rounded-full px-4 py-1.5 text-sm text-white/80 transition-colors hover:bg-white/10 hover:text-white"
-              >
+                className="rounded-full px-4 py-1.5 text-sm text-white/80 transition-colors hover:bg-white/10 hover:text-white">
                 {link.label}
               </a>
             ))}
@@ -53,7 +49,9 @@ export default function Navbar() {
 
           <div className="flex items-center gap-3">
             <div className="hidden sm:block">
-              <Button href="#get-app" variant="primary">
+              <Button
+                href="#get-app"
+                variant="primary">
                 Get Your Card
               </Button>
             </div>
@@ -62,8 +60,7 @@ export default function Navbar() {
               onClick={() => setMenuOpen((open) => !open)}
               aria-label="Toggle menu"
               aria-expanded={menuOpen}
-              className="flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-white md:hidden"
-            >
+              className="flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-white md:hidden">
               <span className="relative block h-3 w-4">
                 <span
                   className={`absolute inset-x-0 top-0 h-px bg-white transition-transform ${
@@ -87,12 +84,14 @@ export default function Navbar() {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-lg px-3 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white"
-              >
+                className="rounded-lg px-3 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white">
                 {link.label}
               </a>
             ))}
-            <Button href="#get-app" variant="primary" className="mt-2">
+            <Button
+              href="#get-app"
+              variant="primary"
+              className="mt-2">
               Get Your Card
             </Button>
           </div>

@@ -17,9 +17,9 @@ export const siteConfig = {
 };
 
 export const navLinks = [
-  { label: "How it works", href: "#how-it-works" },
+  { label: "How it works", href: "/how-it-works" },
   { label: "Features", href: "#features" },
-  { label: "Blog", href: "#" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact Us", href: "#contact" },
 ];
 
@@ -154,16 +154,19 @@ export const faqs = [
 export const testimonials = [
   {
     name: "Adewunmi Daniels",
+    image: "/shopping.png",
     quote:
       "I funded my card in dollars before my flight and was tapping to pay for jollof rice within an hour of landing in Lagos.",
   },
   {
     name: "Adebambo David",
+    image: "/scan-2.png",
     quote:
       "No more carrying cash around Lagos. Enterra just works everywhere, every time — POS, ATM, or online.",
   },
   {
     name: "Chiamaka Obi",
+    image: "/scan-card.png",
     quote:
       "Setting spending limits and locking my card from the app gives me total peace of mind while I'm away from home.",
   },

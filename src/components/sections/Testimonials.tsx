@@ -53,7 +53,7 @@ export default function Testimonials() {
               Testimonial
             </span>
             <h2 className="text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl">
-              What our customers say
+              What our customers says
             </h2>
           </span>
 
@@ -87,17 +87,18 @@ export default function Testimonials() {
               data-testimonial-card
               role="listitem"
               tabIndex={0}
-              className="relative flex w-[85%] shrink-0 snap-start gap-9 overflow-hidden rounded-2xl bg-white p-6 outline-none ring-brand-500 focus-visible:ring-2 sm:w-[calc((100%-1.5rem)/2)]">
-              <div className="flex flex-1 flex-col justify-between gap-4">
+              className="relative flex w-[85%] shrink-0 snap-start gap-19 overflow-hidden rounded-2xl bg-white p-6 outline-none ring-brand-500 focus-visible:ring-2 sm:w-[calc((100%-1.5rem)/2)]">
+              <div className="flex flex-col justify-between gap-4">
                 <p className="text-sm leading-relaxed">{testimonial.quote}</p>
                 <p className="text-sm font-semibold">{testimonial.name}</p>
               </div>
+
               <Image
-                width={200}
-                height={240}
-                src={"/home-hero-banner.webp"}
+                width={330}
+                height={440}
+                src={testimonial.image}
                 alt={testimonial.name}
-                className="h-28 w-24 shrink-0 rounded-xl object-cover"
+                className="h-100 shrink-0 rounded-xl object-cover"
               />
             </div>
           ))}
