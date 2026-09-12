@@ -27,7 +27,8 @@ export default function OpengraphImage() {
               width: 40,
               height: 40,
               borderRadius: 10,
-              background: "#33B28E",
+              background: "#005652",
+              border: "2px solid rgba(255,255,255,0.15)",
             }}
           />
           <span style={{ fontSize: 32, fontWeight: 700 }}>

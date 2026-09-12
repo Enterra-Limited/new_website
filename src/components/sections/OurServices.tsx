@@ -18,8 +18,8 @@ export default function OurServices() {
           <div className="grid gap-14 lg:grid-cols-2 lg:gap-16">
             <div className="flex flex-col gap-8">
               <div className="flex flex-col gap-4">
-                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
-                  <span className="h-1.5 w-1.5 rounded-sm bg-current" />
+                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
+                  <span className="h-1.5 w-1.5 rounded-sm bg-accent" />
                   Why Enterra
                 </span>
                 <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl md:text-[2.75rem]">
@@ -61,7 +61,7 @@ export default function OurServices() {
                       key={feature.title}
                       className="rounded-2xl border border-white/10 bg-white/5 p-5"
                     >
-                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-accent">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent/20 text-white">
                         <Icon size={18} />
                       </span>
                       <h3 className="mt-4 text-sm font-semibold text-white">

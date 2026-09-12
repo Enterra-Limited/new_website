@@ -24,10 +24,10 @@ export default function SectionHeading({
     >
       <span
         className={`inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] ${
-          isDark ? "text-accent" : "text-accent-dark"
+          isDark ? "text-white/80" : "text-accent-dark"
         }`}
       >
-        <span className="h-1.5 w-1.5 rounded-sm bg-current" />
+        <span className="h-1.5 w-1.5 rounded-sm bg-accent" />
         {eyebrow}
       </span>
       <h2
