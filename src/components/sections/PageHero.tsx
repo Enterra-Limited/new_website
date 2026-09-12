@@ -12,7 +12,7 @@ export default function PageHero({ eyebrow, title, description, backgroundImage 
       style={{ backgroundImage: `url(${backgroundImage})` }}>
       <div className="absolute inset-0 bg-linear-to-t from-brand-950 via-brand-950/60 to-brand-950/70" />
 
-      <div className="relative flex min-h-[520px] flex-col justify-end pb-14 pt-40 sm:min-h-[600px] sm:pb-20">
+      <div className="relative flex min-h-160 flex-col justify-end pb-14 pt-40 sm:min-h-180 sm:pb-20">
         <div className="mx-auto flex w-full container flex-col gap-5 px-6 sm:px-8">
           <span className="inline-flex w-fit items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-white/70">
             <span className="h-2 w-2 rounded-xs bg-accent" />

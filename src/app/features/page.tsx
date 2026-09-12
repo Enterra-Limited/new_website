@@ -18,7 +18,7 @@ export default function FeaturesPage() {
           </>
         }
         description="From sign-up to spending in Nigeria — here's how Enterra makes your money work for you, no matter where you're coming from."
-        backgroundImage="/features-hero.webp"
+        backgroundImage="/scan-card.png"
       />
       <FeaturesGrid />
       <Banner />

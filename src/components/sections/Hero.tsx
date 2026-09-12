@@ -14,7 +14,6 @@ export default function Hero() {
       <div className="absolute inset-0 bg-linear-to-t from-brand-950 via-brand-950/60 to-brand-950/70" />
 
       <div className="relative flex min-h-200 flex-col">
-        {/* Hero content */}
         <Container className="flex flex-1 flex-col justify-between gap-16 pb-10 pt-6 sm:pb-16">
           <div className="flex flex-col gap-3 mt-28">
             <span className="inline-flex w-fit items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-white/70">

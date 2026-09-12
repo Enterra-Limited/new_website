@@ -71,11 +71,11 @@ export default function Steps() {
           <Button
             href="#get-app"
             variant="primary"
-            className="w-fit shrink-0 bg-brand-900 text-white">
+            className="w-fit shrink-0 bg-accent text-white">
             Get Enterra App
-            <span className="flex items-center -space-x-1">
-              <FaGooglePlay size={13} />
-              <FaApple size={16} />
+            <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
+              <FaGooglePlay size={17} />
+              <FaApple size={20} />
             </span>
           </Button>
         </div>
