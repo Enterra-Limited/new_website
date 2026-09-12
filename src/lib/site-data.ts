@@ -26,15 +26,23 @@ export const navLinks = [
 export const appCardHighlights = [
   {
     label: "Flexible spending, in-store, online, locally",
+    image: "/guy-with-ball.jpg",
+    alt: "Man laughing on the beach holding a beach ball",
   },
   {
     label: "No hidden fees or recurring charges",
+    image: "/beautiful-smile.jpg",
+    alt: "Woman laughing outdoors holding an iced drink",
   },
   {
     label: "Block/unblock, change PIN, manage limits instantly",
+    image: "/guy-with-glass.jpg",
+    alt: "Man relaxing on a sofa checking his phone",
   },
   {
     label: "Track every transaction in real time",
+    image: "/home-hero-banner.webp",
+    alt: "Person checking transaction alerts at home",
   },
 ];
 
@@ -63,7 +71,8 @@ export const serviceFeatures = [
   {
     icon: "card",
     title: "One card, everywhere",
-    description: "From dining and shopping to transport & hotels, Enterra makes it easy to pay in Nigeria.",
+    description:
+      "From dining and shopping to transport & hotels, Enterra makes it easy to pay in Nigeria.",
   },
 ] as const;
 
@@ -71,7 +80,8 @@ export const features = [
   {
     icon: "wallet",
     title: "Instant Card Funding",
-    description: "Top up your wallet in seconds from your bank or card and start spending right away.",
+    description:
+      "Top up your wallet in seconds from your bank or card and start spending right away.",
   },
   {
     icon: "shield",

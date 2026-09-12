@@ -1,12 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import Logo from "@/components/ui/Logo";
 import { navLinks } from "@/lib/site-data";
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -18,6 +20,11 @@ export default function Navbar() {
   }, []);
 
   const solid = scrolled || menuOpen;
+  // The privacy policy page has a light background at the top (no dark
+  // hero behind the nav), so the logo starts black there and switches to
+  // white once the header gets its solid dark background.
+  const isLightAtTop = pathname === "/privacy-policy";
+  const logoVariant = isLightAtTop && !solid ? "black" : "white";
 
   return (
     <header
@@ -30,7 +37,7 @@ export default function Navbar() {
       <Container>
         {/* Nav */}
         <div className="flex items-center justify-between py-6">
-          <Logo />
+          <Logo variant={logoVariant} />
 
           <nav className="hidden items-center gap-1 rounded-full border border-white/10 bg-white/5 px-2 py-1.5 backdrop-blur md:flex">
             {navLinks.map((link) => (

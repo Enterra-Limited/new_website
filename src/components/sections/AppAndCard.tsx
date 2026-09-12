@@ -1,11 +1,13 @@
 import { FaApple, FaGooglePlay } from "react-icons/fa6";
 import Container from "@/components/ui/Container";
-import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
 import { appCardHighlights } from "@/lib/site-data";
+import Image from "next/image";
 
 export default function AppAndCard() {
   return (
-    <section id="get-app" className="bg-cream py-20 sm:py-28">
+    <section
+      id="get-app"
+      className="bg-cream py-20 sm:py-28">
       <Container>
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div className="flex flex-col gap-4">
@@ -13,43 +15,54 @@ export default function AppAndCard() {
               <span className="h-1.5 w-1.5 rounded-sm bg-current" />
               Your App &amp; Card
             </span>
-            <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl md:text-[2.75rem]">
+            <h2 className="max-w-sm text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl md:text-[2.75rem]">
               Your reliable physical card
             </h2>
           </div>
 
-          <div className="flex max-w-md flex-col gap-4 lg:items-end lg:text-right">
+          <div className="flex max-w-md flex-col gap-4 lg:items-start lg:text-left">
             <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
-              Delivered on arrival at any Nigerian airport or straight to
-              your door. Tap at POS terminals, withdraw at ATMs, pay online —
-              everywhere Verve is accepted.
+              Delivered on arrival at any Nigerian airport or straight to your door. Tap at POS
+              terminals, withdraw at ATMs, pay online — everywhere Verve is accepted.
             </p>
             <a
               href="#"
-              className="inline-flex items-center gap-3 rounded-full bg-brand-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-900"
-            >
+              className="inline-flex items-center gap-3 rounded-lg bg-accent px-5 py-4 text-sm font-semibold text-white transition hover:bg-brand-900">
               Get Enterra App
-              <span className="flex items-center gap-1.5 border-l border-white/20 pl-3">
-                <FaGooglePlay size={14} />
-                <FaApple size={16} />
+              <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
+                <FaGooglePlay size={17} />
+                <FaApple size={20} />
               </span>
             </a>
           </div>
         </div>
+        <div className="relative mt-14">
+          <div
+            role="list"
+            className="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-px-6 pb-4">
+            {appCardHighlights.map((item, index) => (
+              <div
+                key={item.label}
+                role="listitem"
+                tabIndex={0}
+                className="relative aspect-4/5 min-w-106 shrink-0 snap-start overflow-hidden rounded-3xl outline-none ring-brand-500 focus-visible:ring-2 sm:w-72">
+                <Image
+                  src={item.image}
+                  alt={item.alt}
+                  fill
+                  sizes="(min-width: 640px) 288px, 256px"
+                  className="object-cover"
+                  priority={index === 0}
+                />
+                <div className="absolute inset-0 bg-linear-to-t from-brand-950/80 via-brand-950/10 to-transparent" />
+                <p className="absolute inset-x-0 bottom-0 p-9 text-lg font-medium leading-snug text-white">
+                  {item.label}
+                </p>
+              </div>
+            ))}
+          </div>
 
-        <div className="mt-14 flex snap-x gap-6 overflow-x-auto pb-4 no-scrollbar">
-          {appCardHighlights.map((item) => (
-            <div
-              key={item.label}
-              className="relative aspect-[4/5] w-64 shrink-0 snap-start overflow-hidden rounded-3xl sm:w-72"
-            >
-              <ImagePlaceholder className="absolute inset-0" />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-950/80 via-brand-950/10 to-transparent" />
-              <p className="absolute inset-x-0 bottom-0 p-5 text-sm font-medium leading-snug text-white">
-                {item.label}
-              </p>
-            </div>
-          ))}
+          {/* <div className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-linear-to-l from-white to-transparent dark:from-brand-950 sm:w-20" /> */}
         </div>
       </Container>
     </section>

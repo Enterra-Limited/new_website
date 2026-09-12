@@ -16,12 +16,12 @@ export default function Hero() {
       <div className="relative flex min-h-200 flex-col">
         {/* Hero content */}
         <Container className="flex flex-1 flex-col justify-between gap-16 pb-10 pt-6 sm:pb-16">
-          <div className="flex flex-col gap-5">
+          <div className="flex flex-col gap-3 mt-28">
             <span className="inline-flex w-fit items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-white/70">
               <span className="h-2 w-2 rounded-xs bg-accent" />
               Land in Nigeria ready
             </span>
-            <h1 className="max-w-3xl text-xl font-medium leading-[1.08] tracking-tight text-white sm:text-6xl md:text-7xl">
+            <h1 className="max-w-3xl text-xl font-medium leading-[1.08] tracking-tight text-white sm:text-3xl md:text-6xl">
               spend in naira,
               <br />
               Connect to internet &amp; more.
