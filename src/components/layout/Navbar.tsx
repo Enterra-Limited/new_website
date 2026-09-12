@@ -20,11 +20,9 @@ export default function Navbar() {
   }, []);
 
   const solid = scrolled || menuOpen;
-  // The privacy policy page has a light background at the top (no dark
-  // hero behind the nav), so the logo starts black there and switches to
-  // white once the header gets its solid dark background.
-  const isLightAtTop = ["/privacy-policy", "/blog"].includes(pathname);
-  const logoVariant = isLightAtTop && !solid ? "black" : "white";
+  const isLightAtTop = ["/privacy-policy", "/blog", "/contact"].includes(pathname);
+  const useLightNav = isLightAtTop && !solid;
+  const logoVariant = useLightNav ? "black" : "white";
 
   return (
     <header
@@ -32,7 +30,6 @@ export default function Navbar() {
         solid ? "bg-brand-950/95 shadow-lg shadow-black/10 backdrop-blur" : "bg-transparent"
       }`}>
       <Container>
-        {/* Nav */}
         <div className="flex items-center justify-between py-6">
           <Logo variant={logoVariant} />
 
@@ -41,7 +38,11 @@ export default function Navbar() {
               <a
                 key={link.label}
                 href={link.href}
-                className="rounded-full px-4 py-1.5 text-sm text-white/80 transition-colors hover:bg-white/10 hover:text-white">
+                className={`rounded-full px-4 py-1.5 text-sm transition-colors hover:bg-white/10 ${
+                  useLightNav ?
+                    "text-brand-950/70 hover:text-brand-950"
+                  : "text-white/80 hover:text-white"
+                }`}>
                 {link.label}
               </a>
             ))}

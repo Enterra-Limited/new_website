@@ -1,20 +1,19 @@
 import Image from "next/image";
 
-// Replace these with the real asset paths once photography is available in `public/images/contact`.
 const images = [
   {
-    src: "/images/contact/card-in-hand.jpg",
+    src: "/scan-card.png",
     alt: "Hand holding a stack of cards, selecting one to pay with",
   },
   {
-    src: "/images/contact/woman-on-phone.jpg",
+    src: "/guy-with-ball.jpg",
     alt: "Woman smiling while looking at her phone at a cafe table",
   },
 ];
 
 export default function ContactImages() {
   return (
-    <div className="flex gap-3 lg:w-[300px]">
+    <div className="flex gap-3 lg:w-[300px] flex-1">
       {images.map((image) => (
         <div
           key={image.src}
