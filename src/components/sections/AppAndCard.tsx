@@ -1,7 +1,7 @@
-import { FaApple, FaGooglePlay } from "react-icons/fa6";
 import Container from "@/components/ui/Container";
 import { appCardHighlights } from "@/lib/site-data";
 import Image from "next/image";
+import { AppleIcon, PlayStoreIcon } from "./UseYourCard";
 
 export default function AppAndCard() {
   return (
@@ -30,8 +30,8 @@ export default function AppAndCard() {
               className="inline-flex items-center gap-3 rounded-lg bg-accent px-5 py-4 text-sm font-semibold text-white transition hover:bg-brand-900">
               Get Enterra App
               <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
-                <FaGooglePlay size={17} />
-                <FaApple size={20} />
+                <PlayStoreIcon />
+                <AppleIcon />
               </span>
             </a>
           </div>

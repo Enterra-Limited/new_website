@@ -1,122 +1,79 @@
-import Image from "next/image";
-import { FaApple, FaGooglePlay } from "react-icons/fa6";
+import { HiArrowPath, HiCreditCard, HiGlobeAlt, HiMapPin } from "react-icons/hi2";
 import Container from "@/components/ui/Container";
+import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
+import { serviceFeatures, serviceStats } from "@/lib/site-data";
+import Image from "next/image";
 
-type Service = {
-  index: string;
-  title: string;
-  badge?: string;
-  description: string;
-  image: string;
-  imageAlt: string;
-  cta?: { label: string; href: string };
-};
+const iconMap = {
+  globe: HiGlobeAlt,
+  tap: HiMapPin,
+  sync: HiArrowPath,
+  card: HiCreditCard,
+} as const;
 
-const services: Service[] = [
-  {
-    index: "01",
-    title: "Naira Card & App",
-    description:
-      "Fund your Enterra account in your preferred currency and spend seamlessly in Naira across Nigeria. From everyday purchases to dining, transport, and more, manage it all from one simple app.",
-    image: "/scan-card.png",
-    imageAlt: "Man tapping a card to pay using his phone",
-    cta: { label: "Get Enterra App", href: "#get-app" },
-  },
-  {
-    index: "02",
-    title: "Enterra eSIM",
-    badge: "Coming Soon",
-    description:
-      "Get instant mobile data and calling without the hassle of finding a local SIM. Enterra eSIM will keep you connected wherever your Nigerian adventure takes you.",
-    image: "/esim.png",
-    imageAlt: "Woman in a robe checking her phone at home",
-  },
-];
-
-const STICKY_OFFSET = 40;
-const STICKY_STEP = 24;
-const SLOT_HEIGHT = "min-h-[45vh]"; // extra scroll room a card stays pinned for before being covered
-
-export default function Services() {
+export default function OurServices() {
   return (
-    <section className="bg-cream-100 py-20 sm:py-28">
-      <Container>
-        <div className="mx-auto flex max-w-2xl flex-col items-center gap-4 text-center">
-          <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent-dark">
-            <span className="h-1.5 w-1.5 rounded-sm bg-current" />
-            Our services
-          </span>
-          <h2 className="text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl md:text-5xl">
-            Everything you need
-            <br />
-            for Nigeria, in one place
-          </h2>
-          <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
-            From seamless payments to reliable connectivity, Enterra is building the tools you need
-            to arrive, connect, and move around Nigeria with ease.
-          </p>
-        </div>
-
-        <div className="relative mt-14">
-          {services.map((service, i) => {
-            const isLast = i === services.length - 1;
-            return (
-              <div
-                key={service.title}
-                // Extra height = scroll distance the card stays pinned for.
-                // Last card doesn't need it — nothing scrolls over it after.
-                className={`relative ${isLast ? "" : SLOT_HEIGHT}`}>
-                <div
-                  className="sticky"
-                  style={{
-                    top: `${STICKY_OFFSET + i * STICKY_STEP}px`,
-                    zIndex: i + 1,
-                  }}>
-                  <article className="flex flex-col overflow-hidden rounded-3xl border border-brand-950/8 bg-white lg:flex-row lg:items-start">
-                    <div className="flex flex-1 flex-col justify-center gap-5 p-8 sm:p-10 lg:p-12">
-                      <span className="text-xs font-semibold text-accent-dark">
-                        {service.index}
-                      </span>
-                      <div className="flex flex-wrap items-center gap-3">
-                        <h3 className="text-2xl font-semibold tracking-tight text-brand-950 sm:text-3xl">
-                          {service.title}
-                        </h3>
-                        {service.badge && (
-                          <span className="rounded-full border border-accent-dark/20 bg-accent-dark/10 px-3 py-1 text-xs font-medium text-accent-dark">
-                            {service.badge}
-                          </span>
-                        )}
-                      </div>
-                      <p className="max-w-md text-sm leading-relaxed text-gray-600">
-                        {service.description}
-                      </p>
-                      {service.cta && (
-                        <a
-                          href={service.cta.href}
-                          className="mt-2 inline-flex w-fit items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-950">
-                          {service.cta.label}
-                          <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
-                            <FaGooglePlay size={17} />
-                            <FaApple size={20} />
-                          </span>
-                        </a>
-                      )}
-                    </div>
-
-                    <div className="relative min-h-80 w-full rounded-xl  p-4 shrink-0 sm:min-h-100 lg:h-auto lg:w-[42%]">
-                      <Image
-                        src={service.image}
-                        alt={service.imageAlt}
-                        fill
-                        sizes="(min-width: 1024px) 42vw, 100vw "
-                        className="object-cover rounded-4xl p-4"
-                      />
-                    </div>
-                  </article>
-                </div>
+    <section
+      id="how-it-works"
+      className="py-4 sm:py-6">
+      <Container className=" bg-brand-950 rounded-[2.5rem]">
+        <div className=" p-8 sm:p-12 md:p-16">
+          <div className="grid gap-14 lg:grid-cols-2 lg:gap-16">
+            <div className="flex flex-col gap-8 justify-between">
+              <div className="flex flex-col gap-4">
+                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
+                  <span className="h-1.5 w-1.5 rounded-sm bg-accent" />
+                  YOUR APP & CARD
+                </span>
+                <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl md:text-[2.75rem]">
+                  Everything you need for Nigeria
+                </h2>
+                <p className="max-w-md text-sm leading-relaxed text-white/70 sm:text-base">
+                  Delivered on arrival at any Nigerian airport or straight to your door. Tap at POS
+                  terminals, withdraw at ATMs, pay online — everywhere Verve is accepted.
+                </p>
               </div>
-            );
-          })}
+
+              <dl className="flex flex-col divide-y divide-white/10 border-t border-white/10">
+                {serviceStats.map((stat) => (
+                  <div
+                    key={stat.label}
+                    className="flex items-center justify-between gap-6 py-4">
+                    <dd className="text-2xl font-semibold text-white sm:text-3xl">{stat.value}</dd>
+                    <dt className="text-sm text-white/60">{stat.label}</dt>
+                  </div>
+                ))}
+              </dl>
+            </div>
+
+            <div className="flex flex-col gap-6">
+              <Image
+                src="/scan-card.png"
+                alt="Scan-card"
+                className="aspect-16/10 w-full rounded-3xl max"
+                width={"300"}
+                height={200}
+              />
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {serviceFeatures.map((feature) => {
+                  const Icon = iconMap[feature.icon];
+                  return (
+                    <div
+                      key={feature.title}
+                      className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent/20 text-white">
+                        <Icon size={18} />
+                      </span>
+                      <h3 className="mt-4 text-sm font-semibold text-white">{feature.title}</h3>
+                      <p className="mt-1.5 text-xs leading-relaxed text-white/60">
+                        {feature.description}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
         </div>
       </Container>
     </section>

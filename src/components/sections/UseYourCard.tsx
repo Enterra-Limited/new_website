@@ -1,52 +1,75 @@
-import Container from "@/components/ui/Container";
-import SectionHeading from "@/components/ui/SectionHeading";
-import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
-import TransactionCard from "@/components/ui/TransactionCard";
-import { howItWorksSteps } from "@/lib/site-data";
+import PhotoGallery from "../PhoneGallery";
 
-export default function UseYourCard() {
+export function PlayStoreIcon() {
   return (
-    <section className="bg-cream py-20 sm:py-28">
-      <Container className="grid gap-16 lg:grid-cols-2 lg:items-center lg:gap-12">
-        <div className="flex flex-col gap-10">
-          <SectionHeading
-            eyebrow="How it works"
-            title="Get set up in three simple steps"
-            subtitle="From sign-up to your first tap, Enterra is designed to get you spending in minutes."
-          />
+    <svg
+      viewBox="0 0 24 24"
+      className="h-4 w-4"
+      aria-hidden>
+      <path
+        d="M4 2.5c-.3.2-.5.6-.5 1v17c0 .4.2.8.5 1l9.6-9.5L4 2.5Z"
+        fill="#00D2FF"
+      />
+      <path
+        d="M13.6 12 4 2.5c.2-.1.4-.1.6 0l11 6.3-2 3.2Z"
+        fill="#00F076"
+      />
+      <path
+        d="M13.6 12l2 3.2-11 6.3c-.2.1-.4.1-.6 0l9.6-9.5Z"
+        fill="#EF4444"
+      />
+      <path
+        d="m15.6 15.2-2-3.2 2-3.2 3 1.7c.6.4.6 1.6 0 2l-3 1.7Z"
+        fill="#FFC107"
+      />
+    </svg>
+  );
+}
 
-          <ol className="flex flex-col gap-8">
-            {howItWorksSteps.map((step, index) => (
-              <li key={step.number} className="flex gap-5">
-                <div className="flex flex-col items-center">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-950 text-sm font-semibold text-white">
-                    {step.number}
-                  </span>
-                  {index < howItWorksSteps.length - 1 && (
-                    <span className="mt-2 w-px flex-1 bg-brand-950/15" />
-                  )}
-                </div>
-                <div className="pb-2">
-                  <h3 className="text-base font-semibold text-brand-950">
-                    {step.title}
-                  </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-gray-600">
-                    {step.description}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
+export function AppleIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className="h-4 w-4"
+      fill="currentColor"
+      aria-hidden>
+      <path d="M16.7 12.4c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.9-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.6ZM14.5 5.4c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6 1 .1 1.9-.5 2.5-1.2Z" />
+    </svg>
+  );
+}
 
-        <div className="relative">
-          <ImagePlaceholder
-            label="App preview"
-            className="aspect-[4/5] w-full max-w-md rounded-[2.5rem] lg:ml-auto"
+export default function UseYourCardSection() {
+  return (
+    <section className="bg-[#f2f1ee] px-6 py-24 sm:px-8">
+      <div className="mx-auto max-w-190 text-center">
+        <p className="flex items-center justify-center gap-2 text-xs font-medium tracking-[0.15em] text-[#8a8780]">
+          <span
+            aria-hidden
+            className="inline-block h-1.5 w-1.5 bg-[#8a8780]"
           />
-          <TransactionCard className="absolute -bottom-8 -left-4 sm:-left-8" />
-        </div>
-      </Container>
+          USE YOUR CARD
+        </p>
+        <h2 className="mt-4 text-[40px] font-semibold leading-tight text-[#1c1c1a] sm:text-[48px]">
+          Spend naira everywhere in Nigeria
+        </h2>
+        <p className="mx-auto mt-4 max-w-110 text-[15px] leading-6 text-[#6b6863]">
+          From local markets to five-star hotels, your Enterra card works wherever you go.
+        </p>
+
+        <a
+          href="#get-app"
+          className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0f3a33] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c2b26]">
+          Get Enterra App
+          <span className="flex items-center gap-1.5 pl-1">
+            <PlayStoreIcon />
+            <AppleIcon />
+          </span>
+        </a>
+      </div>
+
+      <div className="mx-auto mt-16 max-w-330">
+        <PhotoGallery />
+      </div>
     </section>
   );
 }

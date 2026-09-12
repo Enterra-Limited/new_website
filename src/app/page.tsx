@@ -4,10 +4,10 @@ import Hero from "@/components/sections/Hero";
 import AppAndCard from "@/components/sections/AppAndCard";
 import OurServices from "@/components/sections/OurServices";
 import Features from "@/components/sections/Features";
-import UseYourCard from "@/components/sections/UseYourCard";
 import FAQSection from "@/components/sections/FAQSection";
 import Testimonials from "@/components/sections/Testimonials";
 import Banner from "@/components/sections/Banner";
+import UseYourCard from "@/components/sections/UseYourCard";
 
 export default function Home() {
   return (
@@ -16,8 +16,8 @@ export default function Home() {
       <main className="flex flex-1 flex-col">
         <Hero />
         <AppAndCard />
-        <OurServices />
         <Features />
+        <OurServices />
         <UseYourCard />
         <FAQSection />
         <Testimonials />

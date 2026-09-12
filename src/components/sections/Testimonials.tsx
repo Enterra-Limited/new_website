@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { HiChevronLeft, HiChevronRight } from "react-icons/hi2";
 import Container from "@/components/ui/Container";
-import ImagePlaceholder from "@/components/ui/ImagePlaceholder";
 import { testimonials } from "@/lib/site-data";
+import Image from "next/image";
 
 const GAP_PX = 24; // matches gap-6
 
@@ -44,7 +44,7 @@ export default function Testimonials() {
   };
 
   return (
-    <section className="bg-cream-100 py-20 sm:py-28">
+    <section className=" py-20 sm:py-28 bg-[#F7F7F7]">
       <Container>
         <div className="flex items-end justify-between gap-6">
           <span className="flex flex-col gap-4">
@@ -87,13 +87,18 @@ export default function Testimonials() {
               data-testimonial-card
               role="listitem"
               tabIndex={0}
-              className="relative aspect-[2/3] w-[85%] shrink-0 snap-start overflow-hidden rounded-2xl outline-none ring-brand-500 focus-visible:ring-2 sm:w-[calc((100%-1.5rem)/2)]">
-              <ImagePlaceholder className="absolute inset-0" />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-950/90 via-brand-950/30 to-transparent" />
-              <div className="absolute inset-x-0 bottom-0 flex flex-col gap-4 p-6">
-                <p className="text-sm leading-relaxed text-white/90">{testimonial.quote}</p>
-                <p className="text-sm font-semibold text-white">{testimonial.name}</p>
+              className="relative flex w-[85%] shrink-0 snap-start gap-9 overflow-hidden rounded-2xl bg-white p-6 outline-none ring-brand-500 focus-visible:ring-2 sm:w-[calc((100%-1.5rem)/2)]">
+              <div className="flex flex-1 flex-col justify-between gap-4">
+                <p className="text-sm leading-relaxed">{testimonial.quote}</p>
+                <p className="text-sm font-semibold">{testimonial.name}</p>
               </div>
+              <Image
+                width={200}
+                height={240}
+                src={"/home-hero-banner.webp"}
+                alt={testimonial.name}
+                className="h-28 w-24 shrink-0 rounded-xl object-cover"
+              />
             </div>
           ))}
         </div>
