@@ -20,7 +20,7 @@ export const navLinks = [
   { label: "How it works", href: "/how-it-works" },
   { label: "Features", href: "#features" },
   { label: "Blog", href: "/blog" },
-  { label: "Contact Us", href: "#contact" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export const appCardHighlights = [

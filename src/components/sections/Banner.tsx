@@ -26,11 +26,11 @@ export default function Banner() {
 
           <div className="relative hidden justify-self-end lg:block">
             <Image
-              width={600}
-              height={600}
+              width={858}
+              height={408}
               src={"/hand-holding-phone.png"}
               alt="hold-phone"
-              className="h-72 w-56 rounded-[2rem]"
+              className="aspect-858/408 w-full max-w-sm rounded-4xl object-cover"
             />
           </div>
         </Container>
