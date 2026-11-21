@@ -31,14 +31,19 @@ export default function CurrencyConverter() {
           Currency conversion
         </span>
         <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl">
-          Transparent rates, zero surprises
+          Know your rate before you spend.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-gray-600 sm:text-base">
-          We show you the exact exchange rate before you convert. No hidden markups, no inflated
-          spreads. What you see is what you get.
+          When you bring dollars, pounds or euros to Nigeria, you should know what you are getting
+          in naira. Enterra shows the applicable exchange rate before you convert, so you can see
+          what your money becomes instead of guessing.
         </p>
 
-        <div className="relative mt-10 w-full max-w-xl rounded-3xl border border-brand-950/10 bg-white p-6 text-left sm:p-8">
+        <p className="mt-4 text-sm font-medium text-brand-950">
+          Enter an amount. Choose your currency. See the naira value.
+        </p>
+
+        <div className="relative mt-6 w-full max-w-xl rounded-3xl border border-brand-950/10 bg-white p-6 text-left sm:p-8">
           {/* Source amount */}
           <div className="flex items-center justify-between gap-4">
             <label className="flex-1">
@@ -111,7 +116,7 @@ export default function CurrencyConverter() {
         </div>
 
         <p className="mt-6 text-sm text-gray-500">
-          Conversion fee <span className="font-semibold text-accent-dark">Included in rate</span>
+          Any applicable conversion cost is shown upfront.
         </p>
       </Container>
     </section>

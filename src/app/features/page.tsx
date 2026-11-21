@@ -17,7 +17,7 @@ export default function FeaturesPage() {
             spend in Nigeria
           </>
         }
-        description="From sign-up to spending in Nigeria — here's how Enterra makes your money work for you, no matter where you're coming from."
+        description="Card controls, clear rates and easy top-ups. Everything you need to keep track of your money while you are in Nigeria."
         backgroundImage="/scan-card.png"
       />
       <FeaturesGrid />

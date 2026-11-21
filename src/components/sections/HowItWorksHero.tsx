@@ -15,8 +15,8 @@ export default function HowItWorksHero() {
             Spend in naira.
           </h1>
           <p className="max-w-xl text-sm leading-relaxed text-white/70 sm:text-base">
-            From sign-up to spending in Nigeria — here&apos;s how Enterra makes your money work for
-            you, no matter where you&apos;re coming from.
+            Set up before your trip, fund in a supported currency and arrive ready to spend.
+            Enterra is built to make the money part of your Nigeria trip feel straightforward.
           </p>
         </div>
       </div>

@@ -17,7 +17,7 @@ const services: Service[] = [
     index: "01",
     title: "Naira Card & App",
     description:
-      "Fund your Enterra account in your preferred currency and spend seamlessly in Naira across Nigeria. From everyday purchases to dining, transport, and more, manage it all from one simple app.",
+      "Fund in your preferred supported currency and spend in naira across Nigeria. Manage your money, card and transactions from one simple app.",
     image: "/scan-card.png",
     imageAlt: "Man tapping a card to pay using his phone",
     cta: { label: "Get Enterra App", href: "#get-app" },
@@ -27,7 +27,7 @@ const services: Service[] = [
     title: "Enterra eSIM",
     badge: "Coming Soon",
     description:
-      "Get instant mobile data and calling without the hassle of finding a local SIM. Enterra eSIM will keep you connected wherever your Nigerian adventure takes you.",
+      "Land connected. Get mobile data and calling without the scramble for a local SIM. Your connection should be ready when you are.",
     image: "/esim.png",
     imageAlt: "Woman in a robe checking her phone at home",
   },
@@ -49,11 +49,11 @@ export default function Features() {
           <h2 className="text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl md:text-5xl">
             Everything you need
             <br />
-            for Nigeria, in one place
+            for Nigeria, in one place.
           </h2>
           <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
-            From seamless payments to reliable connectivity, Enterra is building the tools you need
-            to arrive, connect, and move around Nigeria with ease.
+            Coming to Nigeria should be about the trip, not figuring out how to pay for it. Enterra
+            is building simple tools to help you arrive, connect and spend with less friction.
           </p>
         </div>
 

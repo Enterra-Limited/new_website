@@ -18,31 +18,37 @@ export default function Hero() {
           <div className="flex flex-col gap-3 mt-28">
             <span className="inline-flex w-fit items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-white/70">
               <span className="h-2 w-2 rounded-xs bg-accent" />
-              Land in Nigeria ready
+              Coming to Nigeria? Land ready.
             </span>
             <h1 className="max-w-3xl text-xl font-medium leading-[1.08] tracking-tight text-white sm:text-3xl md:text-6xl">
-              spend in naira,
+              Your money should work
               <br />
-              Connect to internet &amp; more.
+              the moment you land.
             </h1>
           </div>
 
           <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
-            <dl className="flex gap-10 sm:gap-14">
-              {stats.map((stat) => (
-                <div
-                  key={stat.label}
-                  className="flex flex-col gap-1">
-                  <dd className="text-3xl font-semibold text-white sm:text-4xl">{stat.value}</dd>
-                  <dt className="text-sm text-white/60">{stat.label}</dt>
-                </div>
-              ))}
-            </dl>
+            <div className="flex flex-col gap-4">
+              <dl className="flex gap-10 sm:gap-14">
+                {stats.map((stat) => (
+                  <div
+                    key={stat.label}
+                    className="flex flex-col gap-1">
+                    <dd className="text-3xl font-semibold text-white sm:text-4xl">{stat.value}</dd>
+                    <dt className="text-sm text-white/60">{stat.label}</dt>
+                  </div>
+                ))}
+              </dl>
+              <p className="text-sm text-white/60">
+                One account. One card. One less thing to worry about when you land.
+              </p>
+            </div>
 
             <div className="flex flex-col gap-6 lg:max-w-md lg:items-start">
               <p className="text-sm leading-relaxed text-white/70 sm:text-base">
-                Coming to Nigeria? Fund in any currency. Spend in Naira. Enterra gives you the card
-                and app to transact effortlessly across 49M+ businesses.
+                Fund your Enterra account in USD, GBP or EUR and spend in naira across Nigeria with
+                one card and app. Set things up before your trip, so you are not figuring out
+                payments after you arrive.
               </p>
               <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
                 <Button

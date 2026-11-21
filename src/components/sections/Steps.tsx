@@ -19,7 +19,7 @@ const steps: Step[] = [
   {
     title: "Create Your Account",
     description:
-      "Sign up in minutes with your ID and basic details. Verify your identity securely — we're fully compliant with Nigerian regulations.",
+      "Sign up from wherever you are. Complete your identity checks before your trip, so you are not trying to solve banking on arrival.",
     image: "/step-1.png",
     imageAlt: "Enterra app sign up screen",
     panel: "gradient",
@@ -27,7 +27,7 @@ const steps: Step[] = [
   {
     title: "Fund Your Account",
     description:
-      "Add USD, GBP, or EUR from your bank account, or wire transfer. Your balance is ready to spend instantly.",
+      "Add supported USD, GBP or EUR funding through an available funding method. See the applicable exchange rate before you convert.",
     image: "/step-2.png",
     imageAlt: "Enterra app add money screen",
     panel: "gradient",
@@ -35,15 +35,15 @@ const steps: Step[] = [
   {
     title: "Receive Your Card",
     description:
-      "Get your virtual Enterra card immediately. Physical card delivered to you upon arrival in Nigeria.",
+      "Choose the available delivery or collection option for your trip, then have your Naira card ready for your time in Nigeria.",
     image: "/step-3.png",
-    imageAlt: "Enterra Verve debit card",
+    imageAlt: "Enterra Naira card",
     panel: "plain",
   },
   {
     title: "Spend in Nigeria",
     description:
-      "Land in Nigeria and start spending. Tap at POS terminals, withdraw from ATMs, or pay online — all in naira at real-time rates.",
+      "Pay in stores and online, use supported ATMs when you need cash and keep track of your spending in the app.",
     image: "/step-4.png",
     imageAlt: "Enterra app wallet balance and transactions",
     panel: "gradient",
@@ -64,7 +64,7 @@ export default function Steps() {
               How it works
             </span>
             <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl">
-              Get ready for Nigeria in a few simple steps
+              Get ready for Nigeria in a few simple steps.
             </h2>
           </div>
 

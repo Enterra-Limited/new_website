@@ -1,18 +1,26 @@
 export const siteConfig = {
   name: "Enterra",
-  title: "Enterra — Prepaid Naira Card for Travellers & the Diaspora",
+  title: "Enterra | Naira Card for Travellers Coming to Nigeria",
   description:
-    "Enterra is a prepaid Naira card you fund in USD, GBP or EUR. Delivered on arrival at Nigerian airports or straight to your door. No recurring fees, accepted everywhere Verve is accepted.",
+    "Coming to Nigeria? Fund in USD, GBP or EUR and spend in naira with Enterra. Set up before you fly and arrive ready to pay.",
+  ogTitle: "Coming to Nigeria? Make your money work when you land.",
+  ogDescription:
+    "A Naira card and app built for travellers, diaspora and others coming into Nigeria. Fund in foreign currency. Spend in naira.",
   // TODO: replace with the production domain
   url: "https://www.enterra.ng",
   keywords: [
     "Enterra",
-    "prepaid Naira card",
+    "Naira card for foreigners coming to Nigeria",
     "Nigeria travel card",
-    "diaspora card",
-    "Verve card",
-    "fund card in USD",
-    "Nigeria payments",
+    "Nigeria card for tourists",
+    "how to spend money in Nigeria",
+    "foreign currency card Nigeria",
+    "Naira card for tourists",
+    "payment card for foreigners in Nigeria",
+    "travel money Nigeria",
+    "Nigeria expat banking",
+    "diaspora banking Nigeria",
+    "how foreigners pay in Nigeria",
   ],
 };
 
@@ -25,22 +33,22 @@ export const navLinks = [
 
 export const appCardHighlights = [
   {
-    label: "Flexible spending, in-store, online, locally",
+    label: "Pay for the little things, online and in person",
     image: "/guy-with-ball.jpg",
     alt: "Man laughing on the beach holding a beach ball",
   },
   {
-    label: "No hidden fees or recurring charges",
+    label: "Know what you pay before you confirm",
     image: "/beautiful-smile.jpg",
     alt: "Woman laughing outdoors holding an iced drink",
   },
   {
-    label: "Block/unblock, change PIN, manage limits instantly",
+    label: "Freeze your card and set limits from your phone",
     image: "/guy-with-glass.jpg",
     alt: "Man relaxing on a sofa checking his phone",
   },
   {
-    label: "Track every transaction in real time",
+    label: "Get an alert for every transaction",
     image: "/home-hero-banner.webp",
     alt: "Person checking transaction alerts at home",
   },
@@ -56,98 +64,69 @@ export const serviceFeatures = [
   {
     icon: "globe",
     title: "Multi-Currency Funding",
-    description: "Fund with USD, GBP, or EUR and convert to naira at competitive rates.",
+    description:
+      "Fund with supported USD, GBP or EUR from a supported bank account or debit card. You do not have to turn your whole travel budget into naira before you leave.",
   },
   {
     icon: "tap",
-    title: "Accepted Everywhere",
-    description: "Use at 40M+ merchants, ATMs, and online stores across Nigeria.",
+    title: "Accepted Across Nigeria",
+    description:
+      "Use your Enterra card for everyday payments, restaurants, hotels, transport and more wherever your card is accepted.",
   },
   {
     icon: "sync",
     title: "One Clear Rate",
-    description: "Real-time FX rates with full transparency. No hidden markups.",
+    description:
+      "See the exchange rate before you convert. Know what your foreign currency is worth in naira before you spend it.",
   },
   {
     icon: "card",
-    title: "One card, everywhere",
+    title: "One Card, Everywhere",
     description:
-      "From dining and shopping to transport & hotels, Enterra makes it easy to pay in Nigeria.",
+      "One card for the things you actually need to pay for — from breakfast and shopping to hotels and getting around.",
   },
 ] as const;
-
-export const features = [
-  {
-    icon: "wallet",
-    title: "Instant Card Funding",
-    description:
-      "Top up your wallet in seconds from your bank or card and start spending right away.",
-  },
-  {
-    icon: "shield",
-    title: "Bank-Level Security",
-    description: "Your funds and data are protected with end-to-end encryption and card controls.",
-  },
-  {
-    icon: "bell",
-    title: "Real-Time Notifications",
-    description: "Get instant alerts for every transaction, top-up, and card activity.",
-  },
-  {
-    icon: "support",
-    title: "24/7 Customer Support",
-    description: "Our team is on standby around the clock, wherever your trip takes you.",
-  },
-  {
-    icon: "location",
-    title: "Airport & Door Delivery",
-    description: "Pick up your card on arrival or have it delivered straight to your door.",
-  },
-  {
-    icon: "currency",
-    title: "Multi-Currency Wallet",
-    description: "Hold and convert USD, GBP and EUR to naira whenever you need to spend.",
-  },
-] as const;
-
-export const howItWorksSteps = [
-  {
-    number: "01",
-    title: "Order your card",
-    description: "Sign up on the Enterra app in minutes and request your physical card.",
-  },
-  {
-    number: "02",
-    title: "Fund your wallet",
-    description: "Load your card with USD, GBP or EUR at a clear, real-time exchange rate.",
-  },
-  {
-    number: "03",
-    title: "Tap, swipe or pay online",
-    description: "Spend naira anywhere Verve is accepted — no local bank account needed.",
-  },
-];
 
 export const faqs = [
   {
-    question: "What currencies can I fund my Enterra card with?",
+    question: "What currencies can I fund my Enterra account with?",
     answer:
-      "You can fund with US Dollars (USD), British Pounds (GBP), and Euros (EUR). Your funds are converted to naira at competitive real-time rates when you spend.",
+      "You can currently fund with supported US Dollars (USD), British Pounds (GBP) and Euros (EUR). Your funds can be converted to naira at the applicable rate shown to you before conversion.",
   },
   {
     question: "Where can I use the Enterra card in Nigeria?",
     answer:
-      "Anywhere Verve is accepted — that's over 40 million merchants, ATMs, and online stores across Nigeria, from restaurants and hotels to transport and shopping.",
+      "Use your card for supported POS and online payments and at supported ATMs. Before you travel, check the latest card acceptance information for the places and services you expect to use.",
   },
   {
     question: "How long does it take to get my card?",
     answer:
-      "Pick it up on arrival at select Nigerian airports, or have it delivered straight to your door within a few days of ordering.",
+      "Choose the available delivery or collection option when you order. Your expected timing should be shown during the process so you can plan around your arrival date.",
   },
   {
     question: "Are there any hidden fees?",
     answer:
-      "No. Enterra has zero recurring charges — you only ever pay a transparent, real-time FX rate when you fund your card.",
+      "We believe you should know what you are paying before you confirm a transaction. Applicable fees and rates are shown upfront in the app or during the relevant transaction flow.",
+  },
+  {
+    question: "Can foreigners use a Naira card in Nigeria?",
+    answer:
+      "Enterra is designed for travellers, diaspora and other people coming into Nigeria who need a practical way to access and spend naira.",
+  },
+  {
+    question: "Do I need a Nigerian bank account to use Enterra?",
+    answer:
+      "Enterra is designed to reduce the usual friction of setting up local banking just to manage everyday spending in Nigeria. See the latest eligibility and onboarding requirements before opening your account.",
+  },
+  {
+    question: "Can I use Enterra for small everyday purchases?",
+    answer:
+      "Yes, the experience is designed around everyday spending too — not only large transfers. Think coffee, bottled water, meals, transport, shopping and other normal trip expenses.",
+  },
+  {
+    question: "Can I use Enterra if I am visiting Nigeria from abroad?",
+    answer:
+      "Enterra is built around the needs of people coming into Nigeria. Check eligibility, supported funding currencies and current delivery options before your trip.",
   },
 ];
 

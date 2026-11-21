@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     locale: "en_NG",
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: siteConfig.title,
-    description: siteConfig.description,
+    title: siteConfig.ogTitle,
+    description: siteConfig.ogDescription,
   },
   twitter: {
     card: "summary_large_image",
-    title: siteConfig.title,
-    description: siteConfig.description,
+    title: siteConfig.ogTitle,
+    description: siteConfig.ogDescription,
   },
   robots: {
     index: true,

@@ -65,8 +65,9 @@ export default function Footer() {
           <div className="flex max-w-sm flex-col gap-6">
             <Logo />
             <p className="text-sm leading-relaxed text-white/70">
-              Spend like a local from the minute you arrive. A Naira card you fund in foreign
-              currency, built for travellers and the diaspora coming to Nigeria.
+              Spend in naira from the moment you land. Enterra is a Naira card and app built for
+              travellers, diaspora and others coming into Nigeria who want a simpler way to use
+              their money while they are here.
             </p>
             <a
               href="#about"

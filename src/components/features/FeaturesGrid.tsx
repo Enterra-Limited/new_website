@@ -28,16 +28,17 @@ export default function FeaturesGrid() {
               Your app & card
             </span>
             <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl">
-              Your reliable
+              A Naira card without
               <br />
-              physical card
+              the banking runaround.
             </h2>
           </div>
 
           <div className="flex max-w-md flex-col gap-4">
             <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
-              Delivered on arrival at any Nigerian airport or straight to your door. Tap at POS
-              terminals, withdraw at ATMs, pay online — everywhere Verve is accepted.
+              Get a physical Naira card designed for people coming into Nigeria. Have it delivered
+              to your chosen Nigerian airport or address, then pay at POS, online and withdraw cash
+              from supported ATMs — all from one account.
             </p>
             <Button
               href="#get-app"

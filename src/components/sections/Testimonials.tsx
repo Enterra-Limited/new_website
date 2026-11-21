@@ -53,8 +53,11 @@ export default function Testimonials() {
               Testimonial
             </span>
             <h2 className="text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl">
-              What our customers says
+              What our customers say.
             </h2>
+            <p className="text-sm text-gray-600 sm:text-base">
+              Real trips. Real spending. Less money stress.
+            </p>
           </span>
 
           <div className="hidden shrink-0 items-center gap-3 sm:flex">

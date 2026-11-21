@@ -13,15 +13,27 @@ export default function Banner() {
               Limited early access
             </span>
             <h2 className="max-w-lg text-5xl font-semibold leading-tight tracking-tight text-white sm:text-4xl">
-              Nigeria trip coming up?
+              Nigeria trip coming up? Arrive ready.
             </h2>
-            <p className="text-base text-white">Get card-ready before you land.</p>
-            <Button
-              href="#get-app"
-              variant="secondary"
-              className="mt-2 w-fit">
-              Get Your Enterra Card
-            </Button>
+            <p className="max-w-lg text-base text-white">
+              Set up your Enterra account before your flight, fund in your preferred supported
+              currency and have a Naira card ready for your first ride, your first meal and
+              everything after.
+            </p>
+            <div className="mt-2 flex flex-wrap gap-3">
+              <Button
+                href="#get-app"
+                variant="secondary"
+                className="w-fit">
+                Get Early Access
+              </Button>
+              <Button
+                href="#get-app"
+                variant="ghost"
+                className="w-fit border border-white/30 text-white">
+                Get Your Enterra Card
+              </Button>
+            </div>
           </div>
 
           <div className="relative hidden justify-end lg:block">

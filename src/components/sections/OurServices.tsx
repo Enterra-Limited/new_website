@@ -26,11 +26,11 @@ export default function OurServices() {
                   YOUR APP & CARD
                 </span>
                 <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl md:text-[2.75rem]">
-                  Everything you need for Nigeria
+                  Everything you need to spend in Nigeria.
                 </h2>
                 <p className="max-w-md text-sm leading-relaxed text-white/70 sm:text-base">
-                  Delivered on arrival at any Nigerian airport or straight to your door. Tap at POS
-                  terminals, withdraw at ATMs, pay online — everywhere Verve is accepted.
+                  Fund before you fly. Know your rate. Pay for the little things and the big ones.
+                  Keep an eye on your money from your phone.
                 </p>
               </div>
 

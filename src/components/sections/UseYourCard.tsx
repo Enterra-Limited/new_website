@@ -53,10 +53,10 @@ export default function UseYourCardSection() {
             USE YOUR CARD
           </p>
           <h2 className="mt-4 text-[40px] font-semibold leading-tight text-[#1c1c1a] sm:text-[48px]">
-            Spend naira everywhere in Nigeria
+            Spend naira wherever Nigeria takes you.
           </h2>
-          <p className="mx-auto mt-4 max-w-110 text-[15px] leading-6 text-[#6b6863]">
-            From local markets to five-star hotels, your Enterra card works wherever you go.
+          <p className="mx-auto mt-4 max-w-xl text-[15px] leading-6 text-[#6b6863]">
+            From airport rides and coffee to local markets, restaurants, hotels and online shopping, your Enterra card is made for the everyday spending that makes a trip feel easy.
           </p>
 
           <a

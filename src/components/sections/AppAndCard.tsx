@@ -16,15 +16,16 @@ export default function AppAndCard() {
               <span className="h-1.5 w-1.5 rounded-sm bg-current" />
               Your App &amp; Card
             </span>
-            <h2 className="max-w-sm text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl md:text-[2.75rem]">
-              Your reliable physical card
+            <h2 className="max-w-xl text-3xl font-semibold leading-tight tracking-tight text-brand-950 sm:text-4xl md:text-[2.75rem]">
+              A Naira card without the Nigerian banking runaround.
             </h2>
           </div>
 
           <div className="flex max-w-md flex-col gap-4 lg:items-start lg:text-left">
             <p className="text-sm leading-relaxed text-gray-600 sm:text-base">
-              Delivered on arrival at any Nigerian airport or straight to your door. Tap at POS
-              terminals, withdraw at ATMs, pay online — everywhere Verve is accepted.
+              Get a physical Naira card designed for people coming into Nigeria. Have it delivered
+              to your chosen Nigerian airport or address, then pay at POS, online and withdraw cash
+              from supported ATMs — all from one account.
             </p>
             <a
               href="#"

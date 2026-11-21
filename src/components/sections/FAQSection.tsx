@@ -9,8 +9,8 @@ export default function FAQSection() {
       <Container className="flex flex-col items-center gap-12">
         <SectionHeading
           eyebrow="FAQ"
-          title="Frequently asked questions"
-          subtitle="Everything you need to know about Enterra."
+          title="Questions you might have before you land."
+          subtitle="Because the last thing you need on a Nigeria trip is a money surprise."
           align="center"
           className="mx-auto items-center text-center"
         />
