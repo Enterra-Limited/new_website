@@ -33,9 +33,18 @@ const steps: Step[] = [
     panel: "gradient",
   },
   {
+    title: "Request a Card",
+    description:
+      "Request for your Enterra Card  on the app; supply your arrival date and delivery details.",
+    image: "/step-3.png",
+    imageAlt: "Enterra Naira card",
+    panel: "plain",
+  },
+  {
     title: "Receive Your Card",
     description:
-      "Choose the available delivery or collection option for your trip, then have your Naira card ready for your time in Nigeria.",
+      "Upon arrival, our agents will welcome you at the airport with your Enterra card package; so you have one less thing to worry about.",
+    // "Choose the available delivery or collection option for your trip, then have your Naira card ready for your time in Nigeria.",
     image: "/step-3.png",
     imageAlt: "Enterra Naira card",
     panel: "plain",

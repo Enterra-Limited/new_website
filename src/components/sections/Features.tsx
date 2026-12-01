@@ -63,8 +63,6 @@ export default function Features() {
             return (
               <div
                 key={service.title}
-                // Extra height = scroll distance the card stays pinned for.
-                // Last card doesn't need it — nothing scrolls over it after.
                 className={`relative ${isLast ? "" : SLOT_HEIGHT}`}>
                 <div
                   className="sticky"

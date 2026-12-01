@@ -16,9 +16,10 @@ export default function Hero() {
       <div className="relative flex min-h-200 flex-col">
         <Container className="flex flex-1 flex-col justify-between gap-16 pb-10 pt-6 sm:pb-16">
           <div className="flex flex-col gap-3 mt-28">
-            <span className="inline-flex w-fit items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-white/70">
+            <span className="inline-flex w-fit items-center gap-2 font-mono text-md uppercase tracking-[0.15em] text-white/70">
               <span className="h-2 w-2 rounded-xs bg-accent" />
-              Coming to Nigeria? Land ready.
+              Coming to Nigeria?
+              {/* Land Ready */}
             </span>
             <h1 className="max-w-3xl text-xl font-medium leading-[1.08] tracking-tight text-white sm:text-3xl md:text-6xl">
               Your money should work
@@ -29,7 +30,7 @@ export default function Hero() {
 
           <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
             <div className="flex flex-col gap-4">
-              <dl className="flex gap-10 sm:gap-14">
+              {/* <dl className="flex gap-10 sm:gap-14">
                 {stats.map((stat) => (
                   <div
                     key={stat.label}
@@ -41,14 +42,15 @@ export default function Hero() {
               </dl>
               <p className="text-sm text-white/60">
                 One account. One card. One less thing to worry about when you land.
-              </p>
+              </p> */}
             </div>
 
             <div className="flex flex-col gap-6 lg:max-w-md lg:items-start">
               <p className="text-sm leading-relaxed text-white/70 sm:text-base">
-                Fund your Enterra account in USD, GBP or EUR and spend in naira across Nigeria with
+                {/* Fund your Enterra account in USD, GBP or EUR and spend in naira across Nigeria with
                 one card and app. Set things up before your trip, so you are not figuring out
-                payments after you arrive.
+                payments after you arrive. */}
+                Fund the Enterra app in FX before you fly, and spend in Naira when you land.
               </p>
               <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
                 <Button
@@ -58,7 +60,7 @@ export default function Hero() {
                   Get Your Enterra Card
                 </Button>
                 <Button
-                  href="#how-it-works"
+                  href="how-it-works"
                   variant="ghost"
                   className="justify-center border border-white/15 bg-white/10 backdrop-blur">
                   See How It Works

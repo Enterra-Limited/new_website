@@ -18,14 +18,14 @@ export default function OurServices() {
       className="py-4 sm:py-6">
       <Container className=" bg-brand-950 rounded-[2.5rem]">
         <div className=" p-8 sm:p-12 md:p-16">
-          <div className="grid gap-14 lg:grid-cols-2 lg:gap-16">
-            <div className="flex flex-col gap-8 justify-between">
-              <div className="flex flex-col gap-4">
+          <div className="w-full">
+            <div className="flex">
+              <div className="w-6/12 flex flex-col gap-4">
                 <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
                   <span className="h-1.5 w-1.5 rounded-sm bg-accent" />
                   YOUR APP & CARD
                 </span>
-                <h2 className="max-w-md text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl md:text-[2.75rem]">
+                <h2 className="max-w-xl text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl md:text-[2.75rem]">
                   Everything you need to spend in Nigeria.
                 </h2>
                 <p className="max-w-md text-sm leading-relaxed text-white/70 sm:text-base">
@@ -34,7 +34,17 @@ export default function OurServices() {
                 </p>
               </div>
 
-              <dl className="flex flex-col divide-y divide-white/10 border-t border-white/10">
+              <div className="w-6/12">
+                <Image
+                  src="/scan-card.png"
+                  alt="Scan-card"
+                  className="aspect-16/10 w-full rounded-3xl max"
+                  width={"300"}
+                  height={200}
+                />
+              </div>
+
+              {/* <dl className="flex flex-col divide-y divide-white/10 border-t border-white/10">
                 {serviceStats.map((stat) => (
                   <div
                     key={stat.label}
@@ -43,18 +53,11 @@ export default function OurServices() {
                     <dt className="text-sm text-white/60">{stat.label}</dt>
                   </div>
                 ))}
-              </dl>
+              </dl> */}
             </div>
 
-            <div className="flex flex-col gap-6">
-              <Image
-                src="/scan-card.png"
-                alt="Scan-card"
-                className="aspect-16/10 w-full rounded-3xl max"
-                width={"300"}
-                height={200}
-              />
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div className="flex gap-6 py-6">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-4 sm:gap-6 pt-9">
                 {serviceFeatures.map((feature) => {
                   const Icon = iconMap[feature.icon];
                   return (
