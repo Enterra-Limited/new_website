@@ -21,12 +21,12 @@ export default function Banner() {
               everything after.
             </p>
             <div className="mt-2 flex flex-wrap gap-3">
-              <Button
+              {/* <Button
                 href="#get-app"
                 variant="secondary"
                 className="w-fit">
                 Get Early Access
-              </Button>
+              </Button> */}
               <Button
                 href="#get-app"
                 variant="ghost"
