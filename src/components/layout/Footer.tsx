@@ -20,14 +20,17 @@ const locations = [
   "22 Glover Road, Ikoyi, Lagos, Nigeria",
 ];
 
-const legalLinks = [{ label: "Privacy Policy", href: "#privacy-policy" }];
+const legalLinks = [
+  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Cookies Policy", href: "/cookies-policy" },
+];
 
 const socialLinks = [
-  { label: "X", href: "#", icon: FaXTwitter },
-  { label: "LinkedIn", href: "#", icon: FaLinkedinIn },
-  { label: "Facebook", href: "#", icon: FaFacebookF },
-  { label: "Instagram", href: "#", icon: FaInstagram },
-  { label: "TikTok", href: "#", icon: FaTiktok },
+  { label: "X", href: "https://x.com/enterra_hq", icon: FaXTwitter },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/enterra-hq", icon: FaLinkedinIn },
+  { label: "Facebook", href: "https://www.facebook.com/p/Enterra-HQ-61594603070574/", icon: FaFacebookF },
+  { label: "Instagram", href: "https://www.instagram.com/enterra_hq", icon: FaInstagram },
+  { label: "TikTok", href: "https://www.tiktok.com/@enterra_hq", icon: FaTiktok },
 ];
 
 function FooterColumn({ title, children }: { title: string; children: React.ReactNode }) {
@@ -136,6 +139,8 @@ export default function Footer() {
               <a
                 key={label}
                 href={href}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label={label}
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition hover:bg-white hover:text-brand-950">
                 <Icon size={16} />
