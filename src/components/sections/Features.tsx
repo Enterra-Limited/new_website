@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { FaApple, FaGooglePlay } from "react-icons/fa6";
 import Container from "@/components/ui/Container";
+import StoreLink from "@/components/ui/StoreLink";
 
 type Service = {
   index: string;
@@ -9,7 +10,7 @@ type Service = {
   description: string;
   image: string;
   imageAlt: string;
-  cta?: { label: string; href: string };
+  cta?: { label: string };
 };
 
 const services: Service[] = [
@@ -20,7 +21,7 @@ const services: Service[] = [
       "Fund in your preferred supported currency and spend in naira across Nigeria. Manage your money, card and transactions from one simple app.",
     image: "/scan-card.png",
     imageAlt: "Man tapping a card to pay using his phone",
-    cta: { label: "Get Enterra App", href: "#get-app" },
+    cta: { label: "Get Enterra App" },
   },
   {
     index: "02",
@@ -89,15 +90,15 @@ export default function Features() {
                         {service.description}
                       </p>
                       {service.cta && (
-                        <a
-                          href={service.cta.href}
+                        <StoreLink
+                          variant="unstyled"
                           className="mt-2 inline-flex w-fit items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-950">
                           {service.cta.label}
                           <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
                             <FaGooglePlay size={17} />
                             <FaApple size={20} />
                           </span>
-                        </a>
+                        </StoreLink>
                       )}
                     </div>
 

@@ -1,5 +1,5 @@
 import Container from "@/components/ui/Container";
-import Button from "@/components/ui/Button";
+import StoreLink from "@/components/ui/StoreLink";
 import Image from "next/image";
 
 export default function Banner() {
@@ -27,12 +27,9 @@ export default function Banner() {
                 className="w-fit">
                 Get Early Access
               </Button> */}
-              <Button
-                href="#get-app"
-                variant="ghost"
-                className="w-fit border border-white/30 text-white">
+              <StoreLink variant="ghost" className="w-fit border border-white/30 text-white">
                 Get Your Enterra Card
-              </Button>
+              </StoreLink>
             </div>
           </div>
 

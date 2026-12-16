@@ -1,6 +1,6 @@
 import { FaApple, FaGooglePlay } from "react-icons/fa6";
 import Container from "@/components/ui/Container";
-import Button from "@/components/ui/Button";
+import StoreLink from "@/components/ui/StoreLink";
 import { features } from "@/lib/features-data";
 import FeatureCard from "./FeatureCard";
 import FeatureImage from "./FeatureImage";
@@ -40,16 +40,13 @@ export default function FeaturesGrid() {
               to your chosen Nigerian airport or address, then pay at POS, online and withdraw cash
               from supported ATMs — all from one account.
             </p>
-            <Button
-              href="#get-app"
-              variant="primary"
-              className="w-fit bg-accent text-white">
+            <StoreLink variant="primary" className="w-fit bg-accent text-white">
               Get Enterra App
               <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
                 <FaGooglePlay size={20} />
                 <FaApple size={23} />
               </span>
-            </Button>
+            </StoreLink>
           </div>
         </div>
 
