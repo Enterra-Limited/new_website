@@ -1,4 +1,5 @@
 import { FaGooglePlay, FaApple } from "react-icons/fa6";
+import StoreLink from "@/components/ui/StoreLink";
 import PhotoGallery from "../PhoneGallery";
 import Container from "../ui/Container";
 
@@ -59,15 +60,15 @@ export default function UseYourCardSection() {
             From airport rides and coffee to local markets, restaurants, hotels and online shopping, your Enterra card is made for the everyday spending that makes a trip feel easy.
           </p>
 
-          <a
-            href="#get-app"
+          <StoreLink
+            variant="unstyled"
             className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#0f3a33] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c2b26]">
             Get Enterra App
             <span className="flex items-center gap-1.5 pl-1">
               <FaGooglePlay size={20} />
               <FaApple size={23} />
             </span>
-          </a>
+          </StoreLink>
         </div>
 
         <div className="mx-auto mt-16">

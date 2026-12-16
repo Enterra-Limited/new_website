@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import Container from "@/components/ui/Container";
-import Button from "@/components/ui/Button";
+import StoreLink from "@/components/ui/StoreLink";
 import Logo from "@/components/ui/Logo";
 import { navLinks } from "@/lib/site-data";
 
@@ -50,11 +50,9 @@ export default function Navbar() {
 
           <div className="flex items-center gap-3">
             <div className="hidden sm:block">
-              <Button
-                href="#get-app"
-                variant="primary">
+              <StoreLink variant="primary">
                 Get Your Card
-              </Button>
+              </StoreLink>
             </div>
             <button
               type="button"
@@ -89,12 +87,9 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <Button
-              href="#get-app"
-              variant="primary"
-              className="mt-2">
+            <StoreLink variant="primary" className="mt-2">
               Get Your Card
-            </Button>
+            </StoreLink>
           </div>
         )}
       </Container>

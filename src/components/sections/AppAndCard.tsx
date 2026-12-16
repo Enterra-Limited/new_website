@@ -1,4 +1,5 @@
 import Container from "@/components/ui/Container";
+import StoreLink from "@/components/ui/StoreLink";
 // import { appCardHighlights } from "@/lib/site-data";
 import Image from "next/image";
 // import { AppleIcon, PlayStoreIcon } from "./UseYourCard";
@@ -11,7 +12,7 @@ type Service = {
   description: string;
   image: string;
   imageAlt: string;
-  cta?: { label: string; href: string };
+  cta?: { label: string };
 };
 
 const services: Service[] = [
@@ -22,7 +23,7 @@ const services: Service[] = [
       "Fund in your preferred supported currency and spend in naira across Nigeria. Manage your money, card and transactions from one simple app.",
     image: "/scan-card.png",
     imageAlt: "Man tapping a card to pay using his phone",
-    cta: { label: "Get Enterra App", href: "#get-app" },
+    cta: { label: "Get Enterra App" },
   },
   {
     index: "02",
@@ -62,15 +63,15 @@ export default function AppAndCard() {
               to your chosen Nigerian airport or address, then pay at POS, online and withdraw cash
               from supported ATMs — all from one account.
             </p>
-            <a
-              href="#"
+            <StoreLink
+              variant="unstyled"
               className="inline-flex items-center gap-3 rounded-lg bg-accent px-5 py-4 text-sm font-semibold text-white transition hover:bg-brand-900">
               Get Enterra App
               <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
                 <FaGooglePlay size={20} />
                 <FaApple size={23} />
               </span>
-            </a>
+            </StoreLink>
           </div>
         </div>
         <div className="relative mt-14">
@@ -105,15 +106,15 @@ export default function AppAndCard() {
                         {service.description}
                       </p>
                       {service.cta && (
-                        <a
-                          href={service.cta.href}
+                        <StoreLink
+                          variant="unstyled"
                           className="mt-2 inline-flex w-fit items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-950">
                           {service.cta.label}
                           <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
                             <FaGooglePlay size={17} />
                             <FaApple size={20} />
                           </span>
-                        </a>
+                        </StoreLink>
                       )}
                     </div>
 

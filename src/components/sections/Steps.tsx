@@ -5,7 +5,7 @@ import Image from "next/image";
 import { HiArrowsUpDown } from "react-icons/hi2";
 import { FaApple, FaGooglePlay } from "react-icons/fa6";
 import Container from "@/components/ui/Container";
-import Button from "@/components/ui/Button";
+import StoreLink from "@/components/ui/StoreLink";
 
 type Step = {
   title: string;
@@ -77,16 +77,13 @@ export default function Steps() {
             </h2>
           </div>
 
-          <Button
-            href="#get-app"
-            variant="primary"
-            className="w-fit shrink-0 bg-accent text-white">
+          <StoreLink variant="primary" className="w-fit shrink-0 bg-accent text-white">
             Get Enterra App
             <span className="flex items-center gap-2.5 divider-x divide-white border-white/20 pl-3">
               <FaGooglePlay size={17} />
               <FaApple size={20} />
             </span>
-          </Button>
+          </StoreLink>
         </div>
 
         <div className="mt-12 grid gap-24 lg:grid-cols-2 lg:items-start">

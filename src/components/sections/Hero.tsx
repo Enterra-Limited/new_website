@@ -2,6 +2,7 @@
 
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
+import StoreLink from "@/components/ui/StoreLink";
 
 const stats = [
   { value: "40M+", label: "Merchants in Nigeria" },
@@ -53,12 +54,9 @@ export default function Hero() {
                 Fund the Enterra app in FX before you fly, and spend in Naira when you land.
               </p>
               <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-                <Button
-                  href="#get-app"
-                  variant="primary"
-                  className="justify-center bg-white text-black!">
+                <StoreLink variant="primary" className="justify-center bg-white text-black!">
                   Get Your Enterra Card
-                </Button>
+                </StoreLink>
                 <Button
                   href="how-it-works"
                   variant="ghost"
